@@ -32,6 +32,21 @@ def insert(a, newIndex):
     a[i+1] = newThing
 ```
 
+## sort3
+```
+def sort3r(arr, low, high):
+    if (high - low) <= 1:
+        return
+    mid = (high + low) // 2
+    sort3r(arr, low, mid)
+    sort3r(arr, mid, high)
+    merge(arr, low, mid, high)
+```
+
+
+
+
+
 ## sort4
 * pick one, put the things smaller than the one to the left; the things bigger to the right.
 * recursively sort the 2 subarrays
